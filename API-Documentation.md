@@ -191,10 +191,10 @@ You can get the username & password by creating the user.
     }]
 }
 ```
-### Get Comment By Id
+### Get Comment By Message Id
 |  Command 	|   Method	|   Route| Description	|  Private 
 |---	        |---	        |---	 |---	        |---
-| Get Comment By Id| GET | /comment/:id |-  | T
+| Get Comment By Id| GET | /comment/message/:id |-  | T
 
 #### Response
 ```js
@@ -211,10 +211,10 @@ You can get the username & password by creating the user.
     }]
 }
 ```
-### Create Comment
+### Create Comment by Message Id
 |  Command 	|   Method	|   Route| Description	|  Private 
 |---	        |---	        |---	 |---	        |---
-| Create Comment | POST | /comment |-  | T
+| Create Comment | POST | /comment/message/:id |-  | T
 
 #### Payload
 ```js
